@@ -8,7 +8,7 @@ A modern, fully responsive digital identity card application with neumorphic des
 
 ## 🎯 Live Demo
 
-[View Live Demo](https://cardify-app.vercel.app/)
+[View Live Demo](https://cardify-apps.vercel.app/)
 
 ---
 
